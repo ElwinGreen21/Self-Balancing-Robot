@@ -1,0 +1,20 @@
+# Virtual environments
+venv/
+.yolo-env/
+yolo-env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# Model files
+*.pt
+*.blob
+
+# OS files
+.DS_Store
+Thumbs.db
